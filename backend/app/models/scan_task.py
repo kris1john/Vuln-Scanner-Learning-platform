@@ -20,9 +20,7 @@ class ScanType(str, enum.Enum):
     full = "full"
     xss = "xss"
     sqli = "sqli"
-    csrf = "csrf"
     headers = "headers"
-    ports = "ports"
 
 
 class ScanTask(Base):

@@ -125,8 +125,6 @@ export default function DashboardPage() {
                   xss: "XSS 检测",
                   headers: "HTTP 头审计",
                   sqli: "SQL 注入",
-                  csrf: "CSRF",
-                  ports: "端口扫描",
                 };
                 return (
                   <div key={type} style={{ display: "flex", justifyContent: "space-between" }}>

@@ -5,7 +5,7 @@ export type ScanStatus =
   | "failed"
   | "cancelled";
 
-export type ScanType = "full" | "xss" | "sqli" | "csrf" | "headers" | "ports";
+export type ScanType = "full" | "xss" | "sqli" | "headers";
 
 export type Severity = "critical" | "high" | "medium" | "low" | "info";
 

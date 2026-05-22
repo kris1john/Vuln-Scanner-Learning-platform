@@ -10,9 +10,7 @@ const scanTypeLabels: Record<string, string> = {
   full: "全面扫描",
   xss: "XSS",
   sqli: "SQL注入",
-  csrf: "CSRF",
   headers: "HTTP头",
-  ports: "端口",
 };
 
 const statusLabels: Record<string, string> = {

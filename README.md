@@ -30,7 +30,7 @@ VulnScanner 是一个面向安全学习和插件开发练习的 Web 漏洞扫描
 
 ```bash
 git clone https://github.com/kris1john/Vuln-Scanner-Learning-platform.git
-cd vulnscanner
+cd Vuln-Scanner-Learning-platform
 ```
 
 ### 2. 后端安装与迁移

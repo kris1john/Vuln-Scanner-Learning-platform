@@ -15,7 +15,7 @@ export const scanLessons: Record<
     title: "全面扫描",
     shortTitle: "全面",
     summary: "组合当前已实现的插件，帮助你建立一个目标站点的基础安全画像。",
-    modules: ["XSS 反射检测", "HTTP 安全响应头审计"],
+    modules: ["XSS 反射检测", "SQL 注入检测", "HTTP 安全响应头审计"],
     learns: ["不同插件如何收集证据", "风险如何按严重度归类", "扫描结果如何转成修复建议"],
     signals: ["漏洞数量", "风险分布", "插件覆盖范围"],
   },
